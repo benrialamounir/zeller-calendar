@@ -31,5 +31,5 @@ $$h = \left(q + \lfloor\frac{13(m+1)}{5}\rfloor + K + \lfloor\frac{K}{4}\rfloor 
 ```
 git clone https://github.com/benrialamounir/zellers-congruence.git
 cd zellers-congruence
-python main.py
+python calendar.py
 ```
